@@ -29,5 +29,9 @@ The player tries to guess the hidden word one letter at a time before running ou
 3. Make a folder and put the python code and the word lists in it.
 4. Run the code!
 
+```bash
+python Hangman_game.py
+```
+
 ## Adding your own words
 Open `easy.txt`, `medium.txt` or `hard.txt` and add words separated by spaces. You can put them on the same line or on new lines: the game reads the whole file.
